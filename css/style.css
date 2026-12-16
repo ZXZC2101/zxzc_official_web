@@ -7,6 +7,7 @@
 :root {
     --bg-primary: #ffffff;
     --bg-secondary: #f8fafc;
+    --page-bg-image: url('../images/zxzc-lab-background.jpg');
     --bg-card: rgba(255, 255, 255, 0.9);
     --bg-glass: rgba(248, 250, 252, 0.8);
     --text-primary: #1a1a2e;
@@ -49,7 +50,12 @@ html {
 
 body {
     font-family: var(--font-body);
-    background: var(--bg-primary);
+    background-color: var(--bg-primary);
+    background-image: var(--page-bg-image);
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
     color: var(--text-primary);
     line-height: 1.7;
     overflow-x: hidden;
@@ -237,14 +243,14 @@ ul {
     padding: 120px 24px 80px;
     position: relative;
     overflow: hidden;
-    background: url('../src/首页背景图.png') center center / cover no-repeat;
+    background: var(--page-bg-image) center center / cover no-repeat;
 }
 
 .hero-section::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: rgba(255, 255, 255, 0.3);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(246, 252, 254, 0.91) 100%);
     z-index: 0;
 }
 
@@ -543,6 +549,10 @@ ul {
 }
 
 /* === About Section === */
+.about-section {
+    background: rgba(255, 255, 255, 0.89);
+}
+
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -629,7 +639,7 @@ ul {
 
 /* === Tech Section === */
 .tech-section {
-    background: var(--bg-secondary);
+    background: rgba(248, 250, 252, 0.91);
 }
 
 .tech-overview {
@@ -847,7 +857,7 @@ ul {
 
 /* === Achievements Section === */
 .achievements-section {
-    background: var(--bg-primary);
+    background: rgba(255, 255, 255, 0.89);
 }
 
 .achievement-counters {
@@ -1214,7 +1224,7 @@ ul {
 
 /* === Douyin Section === */
 .douyin-section {
-    background: var(--bg-secondary);
+    background: rgba(248, 250, 252, 0.91);
 }
 
 .douyin-grid {
@@ -1341,7 +1351,7 @@ ul {
 
 /* === Contact Section === */
 .contact-section {
-    background: var(--bg-secondary);
+    background: rgba(248, 250, 252, 0.91);
 }
 
 .contact-grid {
@@ -1518,7 +1528,7 @@ ul {
 
 /* === Footer === */
 .footer {
-    background: #f8fafc;
+    background: rgba(248, 250, 252, 0.95);
     border-top: 1px solid rgba(8, 145, 178, 0.1);
     padding: 60px 0 30px;
     position: relative;
@@ -1637,6 +1647,10 @@ ul {
 @media (max-width: 768px) {
     :root {
         --nav-height: 64px;
+    }
+
+    body {
+        background-attachment: scroll;
     }
 
     .nav-toggle {
