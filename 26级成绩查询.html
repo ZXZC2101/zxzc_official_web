@@ -1251,13 +1251,21 @@ canvas {
 
 .hero-credit {
   position: absolute;
-  left: 24px;
-  bottom: 26px;
+  top: calc(var(--header-height) + 18px);
+  right: max(28px, calc((100vw - var(--container)) / 2));
   z-index: 5;
   color: #758ca2;
   font-family: var(--font-mono);
   font-size: 0.55rem;
   letter-spacing: 0.12em;
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  .hero-credit {
+    top: calc(var(--header-height) + 12px);
+    right: 18px;
+  }
 }
 
 /* Result shell and reveal */
