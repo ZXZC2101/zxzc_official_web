@@ -1249,6 +1249,17 @@ canvas {
   writing-mode: vertical-rl;
 }
 
+.hero-credit {
+  position: absolute;
+  left: 24px;
+  bottom: 26px;
+  z-index: 5;
+  color: #758ca2;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.12em;
+}
+
 /* Result shell and reveal */
 
 .result-view {
@@ -3180,6 +3191,15 @@ canvas {
   font-size: 0.53rem;
   letter-spacing: 0.09em;
   text-align: right;
+}
+
+.footer-credit {
+  margin: 18px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
 }
 
 /* Decrypt overlay */
@@ -7940,6 +7960,7 @@ body.is-egg-terminal-open .cursor-click-wave {
         <span>SCROLL TO EXPLORE</span>
       </div>
       <div class="hero-edge-code" aria-hidden="true">ZXZC+ // 31.2304° N / 121.4737° E</div>
+      <div class="hero-credit">制作人：唐潇瞳</div>
     </section>
 
     <!-- ============================================================
@@ -8202,6 +8223,7 @@ body.is-egg-terminal-open .cursor-click-wave {
           <p class="footer-note">成绩与履历以原培训统计表为准；如有疑问，请联系协会培训负责人核验。</p>
           <p class="footer-tech">OFFLINE-FIRST · SINGLE HTML · NO TRACKING</p>
         </div>
+        <p class="footer-credit">制作人：唐潇瞳</p>
       </footer>
     </section>
 
